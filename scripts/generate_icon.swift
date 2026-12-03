@@ -62,7 +62,7 @@ func renderPNG(pixels: Int) -> Data? {
         shadow.shadowOffset = NSSize(width: 0, height: -s * 0.018)
         shadow.shadowBlurRadius = s * 0.032
         shadow.set()
-        NSColor(calibratedRed: 0.10, green: 0.28, blue: 0.82, alpha: 1.0).setFill()
+        NSColor(calibratedRed: 0.04, green: 0.36, blue: 0.85, alpha: 1.0).setFill()
         squircle.fill()
         NSGraphicsContext.restoreGraphicsState()
     }
@@ -103,8 +103,8 @@ func renderPNG(pixels: Int) -> Data? {
     NSGraphicsContext.restoreGraphicsState()
 
     // Crisp subtle glass rim highlight around the squircle edge
-    NSColor.white.withAlphaComponent(0.22).setStroke()
-    squircle.lineWidth = max(0.8, s * 0.012)
+    NSColor.white.withAlphaComponent(0.26).setStroke()
+    squircle.lineWidth = max(0.8, s * 0.011)
     squircle.stroke()
 
     NSGraphicsContext.restoreGraphicsState()
